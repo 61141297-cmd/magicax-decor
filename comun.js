@@ -1,5 +1,5 @@
 // ====== Número de WhatsApp de la empresa (cámbialo SOLO aquí) ======
-const NUMERO='51939627677';
+const NUMERO='51931939793';
 
 // Todos los enlaces con data-wa abren el chat de WhatsApp
 document.querySelectorAll('[data-wa]').forEach(a=>{
